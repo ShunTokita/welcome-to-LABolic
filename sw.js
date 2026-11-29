@@ -2,12 +2,12 @@
 // Keeps the live build and its files so the game opens offline. Online, every
 // request still goes to the network first (so an update shows at once) and
 // refreshes the kept copy; offline, the kept copy answers.
-const CACHE = 'labolic-game-v75-b272744749';
+const CACHE = 'labolic-game-v76-edca58fe71';
 const PREFIX = 'labolic-game-';
 const FILES = [
   "./",
   "index.html",
-  "labolic-playtest-75.html",
+  "labolic-playtest-76.html",
   "manifest.webmanifest",
   "assets/AGT.png",
   "assets/MPSS.png",
