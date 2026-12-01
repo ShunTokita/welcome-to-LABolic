@@ -1196,9 +1196,11 @@
     letter-spacing: .06em; background: var(--cv-accent); color: #fff; font-family: inherit; }
   .cv-okbtn:hover { background: var(--cv-accent-deep); }
 
-  /* A tutorial spotlight in progress (z 1900) would sit on top of a replay.
+  /* A tutorial spotlight in progress (z 1900) would sit on top of a replay,
+     and of the name and look prompts (z 320) a mid-tutorial save can open on boot.
      Hidden, not cleared: the tutorial is where it was once the panel closes. */
-  body:has(.cv-scene.open) #tut-spot, body:has(#cv-gallery.open) #tut-spot { visibility: hidden; }
+  body:has(.cv-scene.open) #tut-spot, body:has(#cv-gallery.open) #tut-spot,
+  body:has(.look-backdrop.open) #tut-spot { visibility: hidden; }
 
   @media (prefers-reduced-motion: reduce) {
     .cv-actor { transition: none; }
@@ -17419,7 +17421,8 @@ let bulkBrokeOnce = false;
 // Story itself) currently open? Used to defer story dispatch.
 // アップデート履歴 (Settings), newest first. Add a line here with each release.
 const UPDATE_LOG = [
-  ['v76', ['設定に「ソースコード解析マップ」へのリンクを追加']],
+  ['v76', ['設定に「ソースコード解析マップ」へのリンクを追加',
+         'チュートリアルの途中で名前・みための設定画面が出たとき、チュートリアルの表示に隠れないように']],
   ['v75', ['UDM開始時に、スコアの低い3つのVariantの元素を公開した状態で始まるように']],
   ['v74', ['プレイヤー名を設定できるように（論文の著者やリーダーボードの名前に反映。設定からいつでも変更可）',
          '熱処理の講習に、石英管がくびれるまでの待ち時間の案内を追加',
